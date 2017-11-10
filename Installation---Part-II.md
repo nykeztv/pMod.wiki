@@ -13,4 +13,4 @@ The script has been pre-configured to use SGM/TDM government vehicles for the tr
 
 * Look at the car you want to add.
 * Type `police_addvehicle` in console
-* Done
+* The data is saved in .txt (JSON) format. If you have multiple servers you may want to carry over the `data folder` to save time.
