@@ -1,3 +1,16 @@
-This page supplies developer hooks and functions. The main purpose of this page is to create modular versions of pMod.
+## Setting up Jail Positions (Required)
 
-This Api will also allow you to make pMod work for a gamemode that differs from darkrp.
+* Stand in the spot where you want the jail to be.
+* Type `police_createjail` in console
+* (Optional) Set up more jail positions. (Recommend: 5-10)
+
+_Jail positions are saved per map. You will need to do jail positions for every map you use._
+
+***
+## Adding Police Vehicles (Optional)
+
+The script has been pre-configured to use SGM/TDM government vehicles for the trunks, but you can easily add more.
+
+* Look at the car you want to add.
+* Type `police_addvehicle` in console
+* Done
