@@ -5,12 +5,15 @@
 
 ## Guides
 * [Currency](https://github.com/nykeztv/pMod/wiki/Currencies)
-* Trunks
-* Ranks
-* Loadouts
 * Arrests
+* Handcuffs
+* City logs
+* Ranks
 * Stats
-* Modules
+* Tickets
+* Trunks
 
 ***
+
+## API
  
