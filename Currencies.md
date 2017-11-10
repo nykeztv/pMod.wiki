@@ -7,7 +7,7 @@ Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 
 ***
 
-###  `function ElitePolice.Currency:AddMoney(ply, amount)`
+`function ElitePolice.Currency:AddMoney(ply, amount)`
 
 
 
