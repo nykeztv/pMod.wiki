@@ -13,11 +13,9 @@ Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 
 Editting is quite simple. All we do is put in what our  mutator function is. For example if my game-mode currency uses ply:addCoins(ply, amount) then we will put that in.
 
-_
-function ElitePolice.Currency:AddMoney(ply, amount)
+_function ElitePolice.Currency:AddMoney(ply, amount)
 	ply:addCoins(amount)
-end
-_
+end_
 
 
 
