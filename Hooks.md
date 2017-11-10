@@ -1,6 +1,18 @@
 `hook.Run( "Police_OnHandCuff", pPlayer, bBool)`
+_Returns nothing_
+Called whenever a person is handcuff
+
+
+***
 
 `hook.Run( "Police_OnArrest", pPlayer, pCaller, sReason)`
+_Returns nothing_
+Called whenever a person is put in jail.
+pPlayer - `Player arrested`
+pCaller - `Person whom arrested pPlayer`
+
+***
+
 
 `hook.Run( "Police_OnBail", pPlayer, pCaller)`
 
