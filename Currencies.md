@@ -5,6 +5,9 @@ Currencies in pMod was created to work with any game-mode at ease. At the time t
 
 Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 
+***
+
+
 * `local sCurrencyName = "darkrp"`
 This is purely cosmetic. This is used to in-game for admins to see what the current currency is as well as developers. It is recommend you change this, but not required.
 
