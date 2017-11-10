@@ -8,6 +8,10 @@ Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 ***
 
 `function ElitePolice.Currency:AddMoney(ply, amount)`
+`ply = Entity Player`
+`amount = integer Number`
+
+_This functions tell pMod how to add/subtract the money._
 
 
 
