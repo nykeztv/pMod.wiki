@@ -4,7 +4,7 @@
 
 
 ## Guides
-* Custom Currency
+* [Currency](https://github.com/nykeztv/pMod/wiki/Currencies)
 * Trunks
 * Ranks
 * Loadouts
