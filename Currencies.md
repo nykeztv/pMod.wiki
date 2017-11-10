@@ -5,7 +5,9 @@ Currencies in pMod was created to work with any game-mode at ease. At the time t
 
 Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 
-At this point you will see 3 different functions. Each has a purpose.
+***
 
-We will start with `function ElitePolice.Currency:AddMoney(ply, amount)`
+## `function ElitePolice.Currency:AddMoney(ply, amount)`
+
+
 
