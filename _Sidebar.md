@@ -12,6 +12,7 @@
 * Stats
 * Tickets
 * Trunks
+* Police Database
 
 ## API
 * [Hooks](https://github.com/nykeztv/pMod/wiki/Hooks)
