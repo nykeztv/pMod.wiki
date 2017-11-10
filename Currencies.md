@@ -24,6 +24,7 @@ Editing is quite simple. All we do is put in what our  mutator function is. For 
 ***
 
 `function ElitePolice.Currency:canAfford(ply, amount)`
+
 **Purpose:** _Allow pMod to determine if the user can afford to spend money required._
 
 So. It's the same as above, we need to use our gamemodes accessor to determine if the user can afford to use the money requested. If our game-mode function uses ply:HasCoins(amount) then we will put that.
