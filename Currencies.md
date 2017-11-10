@@ -9,7 +9,7 @@ Navigate to `lua/policepack/currency/sv_currency.lua` open the file.
 
 `function ElitePolice.Currency:AddMoney(ply, amount)`
 
-Purpose: _Allows pMod to use the gamemode's currency to add/subtract_
+**Purpose:** _Allows pMod to use the gamemode's currency to add/subtract_
 
 
 
