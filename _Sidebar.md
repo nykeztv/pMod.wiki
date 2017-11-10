@@ -14,7 +14,7 @@
 * Trunks
 
 ## API
-* Hooks
+* [Hooks](https://github.com/nykeztv/pMod/wiki/Hooks)
 * Functions
 * Data/SQL
 
